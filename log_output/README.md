@@ -4,7 +4,7 @@
 ```
 k3d cluster create -a 2
 ```
-3) Deploy logger to the cluster with a command:
+3) Deploy logger to the cluster with command:
 ```
 kubectl create deployment logger --image=anssiketomaki/logger
 ```

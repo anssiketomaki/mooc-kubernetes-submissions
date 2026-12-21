@@ -11,5 +11,6 @@ kubectl create deployment todo-app --image=anssiketomaki/todo-app
 4) verify it running in the cluster:
 ```
 kubectl get pods -l app=todo-app
+kubectl logs -f <todo-app-containername>
 ```
 (testing the todo-app working in the cluster requires port-forwarding)
